@@ -539,12 +539,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:22.20.2":
-  version: 22.20.2
-  resolution: "@types/node@npm:22.20.2"
+"@types/node@npm:22.20.8":
+  version: 22.20.8
+  resolution: "@types/node@npm:22.20.8"
   dependencies:
     undici-types: "npm:~6.21.0"
-  checksum: 10c0/1940dbec0c65a454c3651a282970fbfc998e0f0a5492bf5e067d8d9185f0c47cacc0d028153c481c4e6ecd19381ab03bf3f2efadb0cfacd702e74b6d5e4b212e
+  checksum: 10c0/c94ee38f2611decd5389bfadf8198e021957cb4ff42256636b78289fc8816b5d51e7e8b30df4f685d7a415b68358736e372ca9c17551eb62687ee5dce60ca6c1
   languageName: node
   linkType: hard
 
@@ -1419,7 +1419,7 @@ __metadata:
     "@inquirer/checkbox": "npm:5.2.5"
     "@inquirer/select": "npm:5.2.5"
     "@total-typescript/ts-reset": "npm:0.6.1"
-    "@types/node": "npm:22.20.2"
+    "@types/node": "npm:22.20.8"
     "@vitest/coverage-v8": "npm:5.0.0"
     chalk: "npm:6.0.0"
     commander: "npm:15.0.0"
